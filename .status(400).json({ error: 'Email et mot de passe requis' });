@@ -1,0 +1,6 @@
+ id |      email       |                         mot_de_passe                         |    nom    | prenom | role  | telephone |       date_creation        | derniere_connexion | actif | created_by |         updated_at         
+----+------------------+--------------------------------------------------------------+-----------+--------+-------+-----------+----------------------------+--------------------+-------+------------+----------------------------
+  1 | seyo@gmail.com   | $2b$12$N8YZy7JeQqChc3Dpf9hGM.XOBrAfv7hkYQO6ijsq5oNhr7xwWT3o2 | Seyo      | Perben | admin |           | 2025-09-03 11:04:43.899323 |                    | t     |            | 2025-09-03 11:04:43.899323
+  2 | christ@gmail.com | $2b$12$5Gxyko6PQLmnp9DCf1dC6e6M.jPOUD/d.ykUtRhJ86rOprrBNPTe. | Ngamenede | Christ | admin |           | 2025-09-03 11:05:49.517662 |                    | t     |            | 2025-09-03 11:05:49.517662
+(2 lignes)
+
